@@ -1,3 +1,1 @@
-### Codewars Stats
-[![LeetCode Stats](https://jacoblin.cool/radd1ee)](https://leetcode.com/radd1ee)
-
+![LeetCode Stats](https://leetcard.jacoblin.cool/Bx8rWcZUGK?ext=heatmap)
