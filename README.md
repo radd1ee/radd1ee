@@ -1,2 +1,3 @@
 ### Codewars Stats
-![Codewars Activity](https://codewars-activity.vercel.app/radd1ee/en/activity.svg)
+[![LeetCode Stats](https://jacoblin.cool/radd1ee)](https://leetcode.com/radd1ee)
+
