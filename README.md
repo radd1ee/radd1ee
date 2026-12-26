@@ -1,1 +1,1 @@
-![LeetCode Stats](https://leetcard.jacoblin.cool/Bx8rWcZUGK?ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/radd1ee?ext=heatmap)
